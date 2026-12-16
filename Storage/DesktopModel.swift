@@ -13,9 +13,9 @@ final class DesktopModel: ObservableObject {
     @Published var externalApps = ExternalApp.loadAll()
     @Published var externalLaunchMessage: String?
     @Published var spaces: [DesktopSpace] = DesktopSpace.load()
-    @Published var activeSpaceID: UUID
+    @Published var activeSpaceID: UUID = UUID()
 
-    init() { activeSpaceID = spaces.first?.id ?? UUID() }
+    init() { activeSpaceID = spaces.first?.id ?? activeSpaceID }
     var activeWindow: DesktopWindow? { windows.first { $0.id == activeWindowID } }
     var visibleWindows: [DesktopWindow] { windows.filter { !$0.isMinimized && $0.isVisible && $0.spaceID == activeSpaceID } }
 
