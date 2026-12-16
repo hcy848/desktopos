@@ -7,6 +7,12 @@ struct ExternalApp: Identifiable, Codable, Equatable {
     var scheme: String
     var symbol: String = "app.fill"
 
+    // 自定义 init(from:) 会移除合成的成员构造器，这里显式补齐
+    init(id: UUID = UUID(), name: String, scheme: String, symbol: String = "app.fill") {
+        self.id = id; self.name = name; self.scheme = scheme; self.symbol = symbol
+    }
+    init() { self.id = UUID(); self.name = ""; self.scheme = ""; self.symbol = "app.fill" }
+
     enum CodingKeys: String, CodingKey { case id, name, scheme, symbol }
     init(from decoder: Decoder) throws {
         let values = try decoder.container(keyedBy: CodingKeys.self)
