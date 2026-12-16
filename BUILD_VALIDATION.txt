@@ -1,0 +1,15 @@
+Desktop OS V1.0 — phases 2–5 integration
+
+Source files: 14 Swift files
+Swift syntax parse: PASS (swiftc -frontend -parse)
+Xcode project plist syntax: PASS (plutil -lint)
+Xcode build / iOS SDK type-check: NOT RUN (Xcode is not available in this environment)
+Simulator / iPad device test: NOT RUN
+IPA export / SideStore signing: NOT RUN
+
+Important platform constraints:
+- Installed-app full enumeration is not available to ordinary iPadOS apps.
+- External apps launch via user-supplied URL schemes / universal links; no external app embedding or window control.
+- Finder is limited to sandbox and user-authorized files.
+- Terminal is a sandboxed simulator, not a system shell.
+- Mission Control / Spaces / widgets are internal Desktop OS simulations.

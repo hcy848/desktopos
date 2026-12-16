@@ -1,0 +1,62 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		3C7DE8D9DCCE43659A360E27 /* Project object */ = { isa = PBXProject; attributes = { BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1600; }; buildConfigurationList = AF641F58BF3548C18A453EBA; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = 4D7E057FAD364C3DA1B7A780; productRefGroup = 799DC240A61C4FE4AADD94BE; projectDirPath = ""; projectRoot = ""; targets = (59B60C2346C3493DBA0D5211,); };
+		4D7E057FAD364C3DA1B7A780 = { isa = PBXGroup; children = (2A50D24C98D84598AD0D7E6A, A8609D132C7A47A2AE79654F, C90AA7EEC57E43DE8A6E3CE6, 3739F631A4DA422B9158AF5C, EEFE9BB036D84778B7D4175B, F66545D3E8964C98B9C78607, 28C64CE550AB4DE9B60C3DEF, 3E3513B487504175B18C6060, 5ED6E9D7DB03475AA2D8B426, 3E44AA9528BB4FF6A19D09ED, 799DC240A61C4FE4AADD94BE); sourceTree = "<group>"; };
+		2A50D24C98D84598AD0D7E6A /* App */ = { isa = PBXGroup; children = (819DA339259741079CCB43D2); path = "App"; sourceTree = "<group>"; };
+		A8609D132C7A47A2AE79654F /* AppCenter */ = { isa = PBXGroup; children = (805916CC125D4B0BB0DDF7CE, 037C3948558E4C709B0CAB2D, B2975A03A53B4C7A8162464E); path = "AppCenter"; sourceTree = "<group>"; };
+		C90AA7EEC57E43DE8A6E3CE6 /* Apps */ = { isa = PBXGroup; children = (6D6424A8897345C4804069B4, D4383193AB2D447382A6C29F); path = "Apps"; sourceTree = "<group>"; };
+		3739F631A4DA422B9158AF5C /* Desktop */ = { isa = PBXGroup; children = (E4F353B01BA54D039B4658D5); path = "Desktop"; sourceTree = "<group>"; };
+		EEFE9BB036D84778B7D4175B /* Dock */ = { isa = PBXGroup; children = (27FD052C0880420DA0D59CF1); path = "Dock"; sourceTree = "<group>"; };
+		F66545D3E8964C98B9C78607 /* MenuBar */ = { isa = PBXGroup; children = (320FD92060E14AA0B20F4CFB); path = "MenuBar"; sourceTree = "<group>"; };
+		28C64CE550AB4DE9B60C3DEF /* Settings */ = { isa = PBXGroup; children = (89BF60D296DE426D87D58F88); path = "Settings"; sourceTree = "<group>"; };
+		3E3513B487504175B18C6060 /* Storage */ = { isa = PBXGroup; children = (D7B45133F57B4265821D1F01); path = "Storage"; sourceTree = "<group>"; };
+		5ED6E9D7DB03475AA2D8B426 /* Theme */ = { isa = PBXGroup; children = (F7B25620E3344FB39480E9DD); path = "Theme"; sourceTree = "<group>"; };
+		3E44AA9528BB4FF6A19D09ED /* WindowManager */ = { isa = PBXGroup; children = (06A747BFE75447D090F9FDCD, E829785119D047D88C115CE0); path = "WindowManager"; sourceTree = "<group>"; };
+		819DA339259741079CCB43D2 /* DesktopOSApp.swift */ = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DesktopOSApp.swift"; sourceTree = "<group>"; };
+		805916CC125D4B0BB0DDF7CE /* BuiltInApp.swift */ = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BuiltInApp.swift"; sourceTree = "<group>"; };
+		037C3948558E4C709B0CAB2D /* ExternalApp.swift */ = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ExternalApp.swift"; sourceTree = "<group>"; };
+		B2975A03A53B4C7A8162464E /* LauncherOverlay.swift */ = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LauncherOverlay.swift"; sourceTree = "<group>"; };
+		6D6424A8897345C4804069B4 /* AppContentView.swift */ = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppContentView.swift"; sourceTree = "<group>"; };
+		D4383193AB2D447382A6C29F /* BrowserWebView.swift */ = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BrowserWebView.swift"; sourceTree = "<group>"; };
+		E4F353B01BA54D039B4658D5 /* DesktopRootView.swift */ = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DesktopRootView.swift"; sourceTree = "<group>"; };
+		27FD052C0880420DA0D59CF1 /* DockView.swift */ = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DockView.swift"; sourceTree = "<group>"; };
+		320FD92060E14AA0B20F4CFB /* MenuBarView.swift */ = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MenuBarView.swift"; sourceTree = "<group>"; };
+		89BF60D296DE426D87D58F88 /* SettingsOverlay.swift */ = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsOverlay.swift"; sourceTree = "<group>"; };
+		D7B45133F57B4265821D1F01 /* DesktopModel.swift */ = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DesktopModel.swift"; sourceTree = "<group>"; };
+		F7B25620E3344FB39480E9DD /* DesktopTheme.swift */ = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DesktopTheme.swift"; sourceTree = "<group>"; };
+		06A747BFE75447D090F9FDCD /* DesktopWindow.swift */ = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DesktopWindow.swift"; sourceTree = "<group>"; };
+		E829785119D047D88C115CE0 /* DesktopWindowView.swift */ = { isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DesktopWindowView.swift"; sourceTree = "<group>"; };
+		5223F79A97E94853A678847D /* DesktopOSApp.swift in Sources */ = { isa = PBXBuildFile; fileRef = 819DA339259741079CCB43D2; };
+		83BA35B1436D4C50A8D12C94 /* BuiltInApp.swift in Sources */ = { isa = PBXBuildFile; fileRef = 805916CC125D4B0BB0DDF7CE; };
+		CA316B2BC96B426281DD3FB8 /* ExternalApp.swift in Sources */ = { isa = PBXBuildFile; fileRef = 037C3948558E4C709B0CAB2D; };
+		865F07FB78E54AEAB698CA1F /* LauncherOverlay.swift in Sources */ = { isa = PBXBuildFile; fileRef = B2975A03A53B4C7A8162464E; };
+		FF1EA63757A64CE6A4D0332A /* AppContentView.swift in Sources */ = { isa = PBXBuildFile; fileRef = 6D6424A8897345C4804069B4; };
+		0F32264C4A1E474E8FBB613C /* BrowserWebView.swift in Sources */ = { isa = PBXBuildFile; fileRef = D4383193AB2D447382A6C29F; };
+		DF297366A6ED47AE9CA2D7F7 /* DesktopRootView.swift in Sources */ = { isa = PBXBuildFile; fileRef = E4F353B01BA54D039B4658D5; };
+		0A06F6A7A8254546B51625AD /* DockView.swift in Sources */ = { isa = PBXBuildFile; fileRef = 27FD052C0880420DA0D59CF1; };
+		BAC63A4AA1FA41E5AE9A1B30 /* MenuBarView.swift in Sources */ = { isa = PBXBuildFile; fileRef = 320FD92060E14AA0B20F4CFB; };
+		B11EC7788F7C4DE99F49BEF5 /* SettingsOverlay.swift in Sources */ = { isa = PBXBuildFile; fileRef = 89BF60D296DE426D87D58F88; };
+		FC4204698779437AA66A7F3B /* DesktopModel.swift in Sources */ = { isa = PBXBuildFile; fileRef = D7B45133F57B4265821D1F01; };
+		876178D279DA4FCA9FDC370F /* DesktopTheme.swift in Sources */ = { isa = PBXBuildFile; fileRef = F7B25620E3344FB39480E9DD; };
+		990800CEBCD54991BD6166D6 /* DesktopWindow.swift in Sources */ = { isa = PBXBuildFile; fileRef = 06A747BFE75447D090F9FDCD; };
+		C5F93E45A01B498A89D912CD /* DesktopWindowView.swift in Sources */ = { isa = PBXBuildFile; fileRef = E829785119D047D88C115CE0; };
+		799DC240A61C4FE4AADD94BE = { isa = PBXGroup; children = (1176008D674F43D0B18C9CA8); name = Products; sourceTree = "<group>"; };
+		1176008D674F43D0B18C9CA8 /* DesktopOS.app */ = { isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DesktopOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		92B1E7D915264AE68701A60E = { isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (5223F79A97E94853A678847D, 83BA35B1436D4C50A8D12C94, CA316B2BC96B426281DD3FB8, 865F07FB78E54AEAB698CA1F, FF1EA63757A64CE6A4D0332A, 0F32264C4A1E474E8FBB613C, DF297366A6ED47AE9CA2D7F7, 0A06F6A7A8254546B51625AD, BAC63A4AA1FA41E5AE9A1B30, B11EC7788F7C4DE99F49BEF5, FC4204698779437AA66A7F3B, 876178D279DA4FCA9FDC370F, 990800CEBCD54991BD6166D6, C5F93E45A01B498A89D912CD); runOnlyForDeploymentPostprocessing = 0; };
+		05A2520E5FD74A5C90E86365 = { isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		767617CE273B408EAC4D8350 = { isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		59B60C2346C3493DBA0D5211 /* DesktopOS */ = { isa = PBXNativeTarget; buildConfigurationList = D69D0D6E7B2B46D6A32A6081; buildPhases = (92B1E7D915264AE68701A60E, 05A2520E5FD74A5C90E86365, 767617CE273B408EAC4D8350); buildRules = (); dependencies = (); name = DesktopOS; productName = DesktopOS; productReference = 1176008D674F43D0B18C9CA8; productType = "com.apple.product-type.application"; };
+		D0D77915475A4FA789DE3FF7 = { isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Debug; };
+		C9A4F0DB1058460990B10700 = { isa = XCBuildConfiguration; buildSettings = { ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Release; };
+		84E3C261DFD94E4681CDDDB3 = { isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 2; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Desktop OS"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UIUserInterfaceStyle = Automatic; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; IPHONEOS_DEPLOYMENT_TARGET = 18.0; MARKETING_VERSION = 1.0.1; PRODUCT_BUNDLE_IDENTIFIER = com.example.DesktopOS; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "2"; SUPPORTS_MACCATALYST = NO; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; }; name = Debug; };
+		A2B5ADDF4CBB40AC8DE299ED = { isa = XCBuildConfiguration; buildSettings = { CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 2; GENERATE_INFOPLIST_FILE = YES; INFOPLIST_KEY_CFBundleDisplayName = "Desktop OS"; INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity"; INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES; INFOPLIST_KEY_UIUserInterfaceStyle = Automatic; INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"; IPHONEOS_DEPLOYMENT_TARGET = 18.0; MARKETING_VERSION = 1.0.1; PRODUCT_BUNDLE_IDENTIFIER = com.example.DesktopOS; PRODUCT_NAME = "$(TARGET_NAME)"; TARGETED_DEVICE_FAMILY = "2"; SUPPORTS_MACCATALYST = NO; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; }; name = Release; };
+		AF641F58BF3548C18A453EBA = { isa = XCConfigurationList; buildConfigurations = (D0D77915475A4FA789DE3FF7, C9A4F0DB1058460990B10700); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		D69D0D6E7B2B46D6A32A6081 = { isa = XCConfigurationList; buildConfigurations = (84E3C261DFD94E4681CDDDB3, A2B5ADDF4CBB40AC8DE299ED); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = 3C7DE8D9DCCE43659A360E27;
+}
